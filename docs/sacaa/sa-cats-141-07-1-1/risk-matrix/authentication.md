@@ -4,9 +4,9 @@ Risk matrix item: **Authentication**. Each risk category heading quotes the matr
 
 ## Risk category 1: Self declaration { #risk-category-1 }
 
-ATO/DTO responsibility: None
+**ATO/DTO responsibility:** None
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - A quiz can require a signed declaration before every attempt.
 - The learner ticks a box and types their full name.
@@ -15,9 +15,9 @@ First Class LS capabilities:
 
 ## Risk category 2: Logon via Unique password { #risk-category-2 }
 
-ATO/DTO responsibility: None
+**ATO/DTO responsibility:** None
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - Each learner logs in with their own email and password.
 - Email must be verified before first login.
@@ -27,15 +27,15 @@ First Class LS capabilities:
 
 ## Risk category 3: Theory - Logon via Unique password and signature of forms, Practical - instructor signature and license no on forms { #risk-category-3 }
 
-ATO/DTO responsibility: Runs practical training. The instructor signs the practical forms with their licence number, and these forms are kept outside First Class LS.
+**ATO/DTO responsibility:** Runs practical training. The instructor signs the practical forms with their licence number, and these forms are kept outside First Class LS.
 
-First Class LS capabilities: [See Risk Category 4](#risk-category-4)
+**First Class LS capabilities:** [See Risk Category 4](#risk-category-4)
 
 ## Risk category 4: Knowledge Test - Logon via Unique password, Rigorous/undeniable identification (biometrics / proxy controlled \*/\* controlled exam environment) record taken before / during assessment, Examiner signature { #risk-category-4 }
 
-ATO/DTO responsibility: All formal assessment procedures
+**ATO/DTO responsibility:** All formal assessment procedures
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - Each learner logs in with their own email and password.
 - Email must be verified before first login.
@@ -48,8 +48,8 @@ First Class LS capabilities:
 
 ## Risk category 5: SACAA Authorised exam center, proof of ID on entry { #risk-category-5 }
 
-ATO/DTO responsibility: Formal exams are not run in First Class LS (see [section 1](../index.md#section-1)). Candidates write them at a SACAA authorised exam centre, with proof of ID on entry.
+**ATO/DTO responsibility:** Formal exams are not run in First Class LS (see [section 1](../index.md#section-1)). Candidates write them at a SACAA authorised exam centre, with proof of ID on entry.
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - None

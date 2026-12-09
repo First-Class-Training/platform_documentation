@@ -4,18 +4,18 @@ Risk matrix item: **Record keeping**. Each risk category heading quotes the matr
 
 ## Risk category 1: Self declaration / Attendance { #risk-category-1 }
 
-ATO/DTO responsibility: None
+**ATO/DTO responsibility:** None
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - The declaration record keeps the text shown, name typed, time and IP address for each attempt.
 - Each learner's progress through a course is kept. Interactions are stored with timestamps
 
 ## Risk category 2: Audit trail { #risk-category-2 }
 
-ATO/DTO responsibility: None
+**ATO/DTO responsibility:** None
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - An audit log records administrative changes, moderations and views of quiz questions.
 - The audit log exports to CSV for an auditor.
@@ -32,9 +32,9 @@ First Class LS capabilities:
 
 ## Risk category 5: All data kept for 5 years { #risk-category-5 }
 
-ATO/DTO responsibility: Keeps the practical training records held outside First Class LS.
+**ATO/DTO responsibility:** Keeps the practical training records held outside First Class LS.
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - Learners are deactivated, never deleted, so progress and attempts are kept.
 - Every quiz attempt is kept as its own record, re-sits included.

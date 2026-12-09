@@ -4,11 +4,11 @@ Each item is listed with its requirement quoted word for word in the heading.
 
 ## (a) the programme shall have an acceptable identification system and password as a minimum-security feature in alignment with the risk matrix; { #a data-toc-label="(a) Identification and password" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: None
+**ATO/DTO responsibility:** None
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - Each learner logs in with their own email and password.
 - Email must be verified before first login.
@@ -19,19 +19,19 @@ First Class LS capabilities:
 
 ## (b) when conducting an evaluation or knowledge test under risk category 4 to 5 of the risk matrix, then the programme shall take a minimum of 15 random identifiable photos, or a continuous video, or invigilator monitoring the student during the evaluation or knowledge test or have an automated exit from the exam & failure should the testee image change from the uploaded registration photo, or the testee moves out of the camera view, or an additional person comes into the camera view, or any voice/s can be heard; { #b data-toc-label="(b) Proctoring at risk categories 4 and 5" }
 
-Applies: No. Evaluations and knowledge tests at risk categories 4 and 5 are not run in First Class LS (see [section 1](index.md#section-1)).
+**Applies:** No. Evaluations and knowledge tests at risk categories 4 and 5 are not run in First Class LS (see [section 1](index.md#section-1)).
 
-ATO/DTO responsibility: All formal assessment procedures. 
+**ATO/DTO responsibility:** All formal assessment procedures. 
 
-First Class LS capabilities: Not Applicable
+**First Class LS capabilities:** Not Applicable
 
 ## (c) exam records shall be maintained and shall not be able to be deleted or manipulated; { #c data-toc-label="(c) Exam records kept and unchangeable" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: None
+**ATO/DTO responsibility:** None
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - Every quiz attempt is kept as its own record, re-sits included.
 - Each attempt keeps the paper served, the answers, the score, the pass or fail result and why it ended.
@@ -42,11 +42,11 @@ First Class LS capabilities:
 
 ## (d) where applicable, an acceptable form of moderation must be demonstrated; if after moderation it is found the question was defective or not clear and the student is awarded the marks then a record from the moderator showing the student mark awarded must be kept with the results. however the marks on the system cannot be manipulated. { #d data-toc-label="(d) Moderation" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: When appropriate, moderates marks, using the mark moderator role in First Class LS. First Class offers moderation as a service.
+**ATO/DTO responsibility:** When appropriate, moderates marks, using the mark moderator role in First Class LS. First Class offers moderation as a service.
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - A mark moderator can award or remove the mark for one question, giving a reason.
 - The system's own mark is kept beside the moderated one.
@@ -56,11 +56,11 @@ First Class LS capabilities:
 
 ## (e) whenever a question is revised it shall be blocked from the random questions available to the student but, should remain in the system for audit purposes; { #e data-toc-label="(e) Revised questions" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: None
+**ATO/DTO responsibility:** None
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - Quizzes are written in course files under git version control. Content cannot be viewed, edited or deleted in the admin.
 - Any change to a question, typo fixes included, keeps the old version and records a new one with the git commit it came from.
@@ -70,11 +70,11 @@ First Class LS capabilities:
 
 ## (f) the programme information should have either a backup or be stored in different servers, in case of any eventualities happening; { #f data-toc-label="(f) Backup" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: None
+**ATO/DTO responsibility:** None
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - Course content lives in git, separate from the database, and can be reloaded from it.
 - The database is backed up every night, encrypted, and copied off the server. A weekly copy is kept as well.
@@ -84,11 +84,11 @@ First Class LS capabilities:
 
 ## (g) a register of course revisions and/or changes should be kept in a safe manner preferably with an additional backup; { #g data-toc-label="(g) Register of course revisions" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: None
+**ATO/DTO responsibility:** None
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - Full version history of all content changes using Git version control.
 - Git records every course change with author, time and diff. Even single letter changes can be pinpointed
@@ -98,11 +98,11 @@ First Class LS capabilities:
 
 ## (h) the programme shall assess the student when the exam/skills test time has lapsed regardless of the number of questions answered; { #h data-toc-label="(h) Assessed when time lapses" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: None
+**ATO/DTO responsibility:** None
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - (configurable per quiz) A quiz with a time limit submits itself when time runs out, answered or not.
 - The clock keeps running if the learner leaves, closes the tab or logs out.
@@ -112,11 +112,11 @@ First Class LS capabilities:
 
 ## (i) with the exception of timed modules trainees must be given adequate time to complete the training; { #i data-toc-label="(i) Adequate time" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: None
+**ATO/DTO responsibility:** None
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - (configurable per site, organisation, course, cohort or learner registration) Courses are self-paced. Deadlines are not enforced unless staff switch that on.
 - (configurable per site, organisation, course, cohort or learner registration) Where deadlines are enforced, a grace window can be set, and progress is never removed.
@@ -125,11 +125,11 @@ First Class LS capabilities:
 
 ## (j) in the case where a minimum tutorial time applies, the programme shall not permit the student to write the accompanying knowledge test until those minimum tutorial course hours have been met and the course modules have been completed; { #j data-toc-label="(j) Minimum tutorial time" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: All formal assessment procedures
+**ATO/DTO responsibility:** All formal assessment procedures
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - (configurable per quiz) A quiz can require a minimum of learning time on the course before it can be started.
 - (configurable per course part or topic) A topic or course part can require a minimum learning time before the learner moves on.
@@ -140,11 +140,11 @@ First Class LS capabilities:
 
 ## (k) program shall be built in a way not to allow fast forwarding to the knowledge test and any self-assessment must be completed; { #k data-toc-label="(k) No fast forwarding" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: All formal assessments
+**ATO/DTO responsibility:** All formal assessments
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - Items unlock in order and cannot be skipped.
 - A locked item cannot be opened by its URL.
@@ -153,11 +153,11 @@ First Class LS capabilities:
 
 ## (l) the programme must regulate interaction during learning every 2 min and 30 seconds or logout the student automatically; { #l data-toc-label="(l) Interaction every 2 min 30 s" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: None
+**ATO/DTO responsibility:** None
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - (configurable per course part, topic or quiz) A presence rule can require interaction every 2 min 30 s on a topic, a quiz or a whole course part.
 - (configurable per course part, topic or quiz) An inactive learner is warned, then sent to their dashboard or signed out.
@@ -166,11 +166,11 @@ First Class LS capabilities:
 
 ## (m) during exam/knowledge test any disturbance/logout is regarded as a fail; { #m data-toc-label="(m) Disturbance or logout is a fail" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: All formal assessments
+**ATO/DTO responsibility:** All formal assessments
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - (configurable per quiz) A quiz can be set to fail an attempt when the learner signs out, goes inactive or stays away past the timeout.
 - The attempt ends even if the learner never returns.
@@ -179,11 +179,11 @@ First Class LS capabilities:
 
 ## (n) an instructor or a subject matter expert shall be available to assist the learner, who is using the programme; { #n data-toc-label="(n) Instructor or subject matter expert available" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: Makes an instructor or subject matter expert available to assist learners. First Class offers this as a service.
+**ATO/DTO responsibility:** Makes an instructor or subject matter expert available to assist learners. First Class offers this as a service.
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - (configurable per site, organisation, cohort or learner) Learners can message their educators in the LMS.
 - Educators can message their learners through the LMS.
@@ -192,11 +192,11 @@ First Class LS capabilities:
 
 ## (o) the programme shall incorporate well-organized courseware with menus, modules and instructions; { #o data-toc-label="(o) Well-organised courseware" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: None
+**ATO/DTO responsibility:** None
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - Courses are split into parts, topics and quizzes, with an outline in the course player.
 - Courses can include reference material that can be accessed at any time, for example, copies of regulations, checklists and similar
@@ -206,22 +206,22 @@ First Class LS capabilities:
 
 ## (p) the flow of information shall build and develop knowledge, skills and abilities in a logical order; { #p data-toc-label="(p) Logical order" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: None
+**ATO/DTO responsibility:** None
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - Items unlock in the order the author sets.
 - Courses can be split into parts, with progress shown per part.
 
 ## (q) the usability of computer-based training systems in addressing software, human-computer interaction, and hardware factors shall be a primary consideration; { #q data-toc-label="(q) Usability" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: None
+**ATO/DTO responsibility:** None
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - The educator interface works on phones and desktop, and every educator action works by keyboard.
 - Text and borders are designed to meet WCAG contrast targets.
@@ -231,33 +231,33 @@ First Class LS capabilities:
 
 ## (r) the programme should include audio and visual instructions; { #r data-toc-label="(r) Audio and visual instructions" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: None
+**ATO/DTO responsibility:** None
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - Content can embed video, audio, images and PDFs.
 - Longer audio recordings can carry a written transcript.
 
 ## (s) Where applicable, the e-learning online system shall be designed to administer formative and/or summative tests to make a judgment on learner achievement; { #s data-toc-label="(s) Formative and summative tests" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: Assesses as the regulations require.
+**ATO/DTO responsibility:** Assesses as the regulations require.
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - (configurable per quiz) A quiz can carry a pass mark for summative tests, and the learner gets a pass or fail straight after submitting.
 - (configurable per quiz) A quiz with no pass mark gives a score with no verdict, for self-assessment.
 
 ## (t) the pass mark for the knowledge tests and exams shall be no less than the regulated or prescribed pass mark; { #t data-toc-label="(t) Pass mark" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: Sets its standards as the regulations require. All formal assessments
+**ATO/DTO responsibility:** Sets its standards as the regulations require. All formal assessments
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - (configurable per quiz) Pass mark, time limit and attempt limit are set per quiz in the course files.
 - (configurable per quiz page) The number of questions drawn at random from a pool is set per quiz page.
@@ -265,11 +265,11 @@ First Class LS capabilities:
 
 ## (u) a learner is allowed a maximum of two re-writes thereafter, shall redo the course for readmission to the exam; { #u data-toc-label="(u) Two re-writes" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: All formal assessments
+**ATO/DTO responsibility:** All formal assessments
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - (configurable per quiz) A quiz can cap attempts, e.g. at three (first sitting plus two re-writes).
 - A learner with no attempts left cannot retry, and the server refuses any attempt past the limit.
@@ -280,11 +280,11 @@ First Class LS capabilities:
 
 ## (v) a candidate shall receive their results after they have completed the exam and where the candidate is declared competent the system must remediate to 100%: { #v data-toc-label="(v) Results and remediation to 100%" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: Remediates as the regulations require.
+**ATO/DTO responsibility:** Remediates as the regulations require.
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - Learners see their score and pass or fail straight after submitting.
 - (configurable per quiz) A quiz can list the questions the learner got wrong straight after submitting.
@@ -294,21 +294,21 @@ First Class LS capabilities:
 
 ## (w) the training programme and the system shall be approved by the Director; as per the risk matrix; { #w data-toc-label="(w) Approval by the Director" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: Obtains the Director's approval of the training programme and the system, as per the risk matrix.
+**ATO/DTO responsibility:** Obtains the Director's approval of the training programme and the system, as per the risk matrix.
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - None. Approval is a regulatory step, not an LMS capability.
 
 ## (x) identity management and authentication shall be built into the system; { #x data-toc-label="(x) Identity management and authentication" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: None
+**ATO/DTO responsibility:** None
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - Accounts, email verification, password rules and lockout are built in.
 - Passwords are cryptographically hashed and can't be queried from the database.
@@ -318,11 +318,11 @@ First Class LS capabilities:
 
 ## (y) the system shall be hosted within the Republic and have information protection mechanisms; and { #y data-toc-label="(y) Hosted in the Republic, information protection" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: None
+**ATO/DTO responsibility:** None
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - First Class LS runs on Vultr in Johannesburg.
 - Vultr's data centre is ISO 27001:2022 certified for its physical and hypervisor layers.
@@ -334,11 +334,11 @@ First Class LS capabilities:
 
 ## (z) All information shall be kept for a minimum period of five (5) years. { #z data-toc-label="(z) Five-year retention" }
 
-Applies: Yes
+**Applies:** Yes
 
-ATO/DTO responsibility: Keeps the practical training records held outside First Class LS.
+**ATO/DTO responsibility:** Keeps the practical training records held outside First Class LS.
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - Learners are deactivated, never deleted, so progress and attempts are kept.
 - Every quiz attempt is kept as its own record, re-sits included.

@@ -4,35 +4,35 @@ Risk matrix item: **Assessment**. Each risk category heading quotes the matrix c
 
 ## Risk category 1: None { #risk-category-1 }
 
-ATO/DTO responsibility: None
+**ATO/DTO responsibility:** None
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - Not required at this risk category.
 
 ## Risk category 2: Online knowledge test, random questions from master list or randomized question and answer order. { #risk-category-2 }
 
-ATO/DTO responsibility: None
+**ATO/DTO responsibility:** None
 
-First Class LS capabilities: [Refer to Risk category 5](#risk-category-5)
+**First Class LS capabilities:** [Refer to Risk category 5](#risk-category-5)
 
 ## Risk category 3: Online knowledge test, random questions from master list; Instructor verification of knowledge during practical testing prior to completion of forms { #risk-category-3 }
 
-ATO/DTO responsibility: Runs practical testing and verifies the learner's knowledge before completing the forms.
+**ATO/DTO responsibility:** Runs practical testing and verifies the learner's knowledge before completing the forms.
 
-First Class LS capabilities: [Refer to Risk category 5](#risk-category-5)
+**First Class LS capabilities:** [Refer to Risk category 5](#risk-category-5)
 
 ## Risk category 4: Online knowledge test, random questions and answers from master list { #risk-category-4 }
 
-ATO/DTO responsibility: None
+**ATO/DTO responsibility:** None
 
-First Class LS capabilities: [Refer to Risk category 5](#risk-category-5)
+**First Class LS capabilities:** [Refer to Risk category 5](#risk-category-5)
 
 ## Risk category 5: As per regulations { #risk-category-5 }
 
-ATO/DTO responsibility: Assesses as the regulations require.
+**ATO/DTO responsibility:** Assesses as the regulations require.
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - Quizzes are taken online in the course player.
 - A quiz can carry a pass mark, a time limit and an attempt limit.

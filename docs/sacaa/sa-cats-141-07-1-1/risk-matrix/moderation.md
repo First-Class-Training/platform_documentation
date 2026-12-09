@@ -8,9 +8,9 @@ Not applicable.
 
 ## Risk category 2: Internal { #risk-category-2 }
 
-ATO/DTO responsibility: [Refer to Risk category 5](#risk-category-5)
+**ATO/DTO responsibility:** [Refer to Risk category 5](#risk-category-5)
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - A mark moderator can award or remove the mark for one question, giving a reason.
 - The system's own mark is kept beside the moderated one.
@@ -26,9 +26,9 @@ First Class LS capabilities:
 
 ## Risk category 5: Internal moderation and SACAA auditing { #risk-category-5 }
 
-ATO/DTO responsibility: When appropriate, moderates marks, using the mark moderator role in First Class LS. First Class offers moderation as a service.
+**ATO/DTO responsibility:** When appropriate, moderates marks, using the mark moderator role in First Class LS. First Class offers moderation as a service.
 
-First Class LS capabilities:
+**First Class LS capabilities:**
 
 - A mark moderator can award or remove the mark for one question, giving a reason.
 - The system's own mark is kept beside the moderated one.
