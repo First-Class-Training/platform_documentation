@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{#- Swap the theme's CSS-drawn icons (set as mask images in CSS variables)
+    for Phosphor icons from overrides/.icons/phosphor. Icons set in
+    zensical.toml (theme.icon, admonitions, palette toggles) are handled there. -#}
+{% block extrahead %}
+  {{ super() }}
+  {% set css_icons = {
+    "--md-clipboard-icon": "phosphor/copy",
+    "--md-code-copy-icon": "phosphor/copy",
+    "--md-code-select-icon": "phosphor/cursor-text",
+    "--md-details-icon": "phosphor/caret-right",
+    "--md-nav-icon--next": "phosphor/caret-right",
+    "--md-path-icon": "phosphor/caret-right",
+    "--md-search-icon": "phosphor/magnifying-glass",
+    "--md-toc-icon": "phosphor/list-bullets",
+    "--md-footnotes-icon": "phosphor/arrow-u-up-left",
+    "--md-tabbed-icon--prev": "phosphor/caret-left",
+    "--md-tabbed-icon--next": "phosphor/caret-right",
+    "--md-tasklist-icon": "phosphor/circle",
+    "--md-tasklist-icon--checked": "phosphor/check-circle-fill",
+  } %}
+  {% set _ = namespace(style = "<style>:root{") %}
+  {% for name, icon in css_icons | items %}
+    {% import ".icons/" ~ icon ~ ".svg" as svg %}
+    {% set _.style = _.style ~ name ~ ":url('data:image/svg+xml;charset=utf-8," ~ svg | replace("\n", "") | urlencode ~ "');" %}
+  {% endfor %}
+  {{ (_.style ~ "}</style>") | safe }}
+{% endblock %}

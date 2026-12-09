@@ -110,3 +110,21 @@
 .md-typeset .grid.cards > ul > li,
 .md-typeset .grid > .card { border-radius: 0.75rem; }
 .md-typeset .grid.cards > ul > li:hover { border-color: var(--fc-teal); }
+
+/* Whole card is clickable: the card's link stretches over the card */
+.md-typeset .grid.cards > ul > li { position: relative; }
+.md-typeset .grid.cards > ul > li a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+.md-typeset .grid.cards > ul > li a,
+.md-typeset .grid.cards > ul > li a:hover { text-decoration: none; }
+
+/* Card heading icons in brand teal */
+.md-typeset .grid.cards > ul > li > p:first-child .twemoji { color: var(--fc-teal); }
+
+/* ---- Footer: same background as the header in both schemes ---- */
+.md-footer,
+.md-footer-meta { background-color: var(--md-default-bg-color--light); }

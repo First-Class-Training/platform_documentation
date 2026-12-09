@@ -41,7 +41,7 @@ extra_css = ["stylesheets/brand.css"]
 
 [project.theme]
 # variant = "classic"
-# custom_dir = "overrides"
+custom_dir = "overrides"
 favicon = "assets/brand/favicon.png"
 language = "en"
 features = [
@@ -80,14 +80,40 @@ logo = "assets/brand/fc-logo.svg"
 # so no request goes to Google Fonts.
 font = false
 
-# [project.theme.icon]
-# logo = "lucide/smile"
+# Phosphor icons (regular weight, MIT) vendored in overrides/.icons/phosphor.
+# CSS-drawn theme icons (copy button, chevrons, breadcrumbs) are swapped in overrides/main.html.
+[project.theme.icon]
+edit = "phosphor/pencil-simple"
+view = "phosphor/file-code"
+top = "phosphor/arrow-circle-up"
+share = "phosphor/share-network"
+menu = "phosphor/list"
+alternate = "phosphor/translate"
+search = "phosphor/magnifying-glass"
+close = "phosphor/x"
+previous = "phosphor/arrow-left"
+next = "phosphor/arrow-right"
+annotation = "phosphor/plus-circle"
+
+[project.theme.icon.admonition]
+note = "phosphor/pencil-simple-line"
+abstract = "phosphor/clipboard-text"
+info = "phosphor/info"
+tip = "phosphor/lightbulb"
+success = "phosphor/check-circle"
+question = "phosphor/question"
+warning = "phosphor/warning"
+failure = "phosphor/x-circle"
+danger = "phosphor/lightning"
+bug = "phosphor/bug"
+example = "phosphor/flask"
+quote = "phosphor/quotes"
 
 [[project.theme.palette]]
 media = "(prefers-color-scheme)"
 primary = "custom"
 accent = "custom"
-toggle.icon = "lucide/sun-moon"
+toggle.icon = "phosphor/circle-half"
 toggle.name = "Switch to light mode"
 
 [[project.theme.palette]]
@@ -95,7 +121,7 @@ media = "(prefers-color-scheme: light)"
 scheme = "default"
 primary = "custom"
 accent = "custom"
-toggle.icon = "lucide/sun"
+toggle.icon = "phosphor/sun"
 toggle.name = "Switch to dark mode"
 
 [[project.theme.palette]]
@@ -103,8 +129,11 @@ media = "(prefers-color-scheme: dark)"
 scheme = "slate"
 primary = "custom"
 accent = "custom"
-toggle.icon = "lucide/moon"
+toggle.icon = "phosphor/moon"
 toggle.name = "Switch to system preference"
+
+[project.extra]
+generator = false  # hide "Made with Zensical" in the footer
 
 # [[project.extra.social]]
 # icon = "fontawesome/brands/github"
@@ -129,6 +158,7 @@ pymdownx.caret = {}
 pymdownx.details = {}
 pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
 pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.emoji.options.custom_icons = ["overrides/.icons"]
 pymdownx.highlight.anchor_linenums = true
 pymdownx.highlight.line_spans = "__span"
 pymdownx.highlight.pygments_lang_class = true
