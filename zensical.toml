@@ -18,6 +18,21 @@ nav = [
   ] },
   { "SACAA compliance" = [
     "sacaa/index.md",
+    { "SA-CATS 141.07.1.1 e-learning" = [
+      "sacaa/sa-cats-141-07-1-1/index.md",
+      { "Terminology" = "sacaa/sa-cats-141-07-1-1/terminology.md" },
+      { "Risk matrix" = [
+        "sacaa/sa-cats-141-07-1-1/risk-matrix/index.md",
+        { "Authentication" = "sacaa/sa-cats-141-07-1-1/risk-matrix/authentication.md" },
+        { "Standards" = "sacaa/sa-cats-141-07-1-1/risk-matrix/standards.md" },
+        { "Record keeping" = "sacaa/sa-cats-141-07-1-1/risk-matrix/record-keeping.md" },
+        { "Moderation" = "sacaa/sa-cats-141-07-1-1/risk-matrix/moderation.md" },
+        { "Assessment" = "sacaa/sa-cats-141-07-1-1/risk-matrix/assessment.md" },
+        { "Remediation" = "sacaa/sa-cats-141-07-1-1/risk-matrix/remediation.md" },
+        { "Security features" = "sacaa/sa-cats-141-07-1-1/risk-matrix/security-features.md" },
+      ] },
+      { "Items (a) to (z)" = "sacaa/sa-cats-141-07-1-1/requirements-a-to-z.md" },
+    ] },
   ] },
 ]
 
@@ -121,7 +136,8 @@ pymdownx.inlinehilite = {}
 pymdownx.keys = {}
 pymdownx.magiclink = {}
 pymdownx.mark = {}
-pymdownx.smartsymbols = {}
+# (c), (r) and (tm) stay as typed: regulation items are lettered (c) and (r).
+pymdownx.smartsymbols = { copyright = false, registered = false, trademark = false }
 # pymdownx.snippets.base_path = "includes"
 pymdownx.superfences.custom_fences = [
   { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
