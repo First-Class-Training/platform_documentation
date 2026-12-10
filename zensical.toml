@@ -159,6 +159,13 @@ nav = [
       { "Coherence matrix" = "sacaa/sa-cats-141-07-1-1/coherence-matrix.md" },
       { "Terminology" = "sacaa/sa-cats-141-07-1-1/terminology.md" },
       { "Coherence proof" = "sacaa/sa-cats-141-07-1-1/coherence-proof.md" },
+      { "Evidence" = [
+        { "Database access audit procedure" = "sacaa/sa-cats-141-07-1-1/evidence/database-access-audit.md" },
+        { "Git log of content edits" = "sacaa/sa-cats-141-07-1-1/evidence/content-git-log.md" },
+        { "Mobile responsiveness" = "sacaa/sa-cats-141-07-1-1/evidence/mobile-responsiveness.md" },
+        { "Database backup procedure" = "sacaa/sa-cats-141-07-1-1/evidence/database-backups.md" },
+        { "Hosting on Vultr" = "sacaa/sa-cats-141-07-1-1/evidence/hosting.md" },
+      ] },
     ] },
   ] },
 ]
