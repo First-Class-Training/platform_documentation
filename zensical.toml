@@ -19,19 +19,10 @@ nav = [
   { "SACAA compliance" = [
     "sacaa/index.md",
     { "SA-CATS 141.07.1.1 e-learning" = [
-      "sacaa/sa-cats-141-07-1-1/index.md",
+      { "Verbatim regulations" = "sacaa/sa-cats-141-07-1-1/verbatim-regulations.md" },
+      { "Coherence matrix" = "sacaa/sa-cats-141-07-1-1/coherence-matrix.md" },
       { "Terminology" = "sacaa/sa-cats-141-07-1-1/terminology.md" },
-      { "Risk matrix" = [
-        "sacaa/sa-cats-141-07-1-1/risk-matrix/index.md",
-        { "Authentication" = "sacaa/sa-cats-141-07-1-1/risk-matrix/authentication.md" },
-        { "Standards" = "sacaa/sa-cats-141-07-1-1/risk-matrix/standards.md" },
-        { "Record keeping" = "sacaa/sa-cats-141-07-1-1/risk-matrix/record-keeping.md" },
-        { "Moderation" = "sacaa/sa-cats-141-07-1-1/risk-matrix/moderation.md" },
-        { "Assessment" = "sacaa/sa-cats-141-07-1-1/risk-matrix/assessment.md" },
-        { "Remediation" = "sacaa/sa-cats-141-07-1-1/risk-matrix/remediation.md" },
-        { "Security features" = "sacaa/sa-cats-141-07-1-1/risk-matrix/security-features.md" },
-      ] },
-      { "Items (a) to (z)" = "sacaa/sa-cats-141-07-1-1/requirements-a-to-z.md" },
+      { "Coherence proof" = "sacaa/sa-cats-141-07-1-1/coherence-proof.md" },
     ] },
   ] },
 ]
