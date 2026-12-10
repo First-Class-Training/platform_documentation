@@ -14,7 +14,143 @@ nav = [
   { "Home" = "index.md" },
   { "User manuals" = [
     "manuals/index.md",
-    { "Example manual page" = "manuals/example.md" },
+    { "Learner" = [
+      "manuals/learner/index.md",
+      { "Signing in" = [
+        { "How to create an account" = "manuals/learner/create-an-account.md" },
+        { "How to reset a password" = "manuals/learner/reset-a-password.md" },
+      ] },
+      { "Getting around" = [
+        { "How to open a course" = "manuals/learner/open-a-course.md" },
+        { "How to open a course item from a link" = "manuals/learner/open-a-course-item-from-a-link.md" },
+      ] },
+      { "Working through a course" = [
+        { "How to read a course's details page" = "manuals/learner/read-a-course-details-page.md" },
+        { "How to read a course's reference material" = "manuals/learner/read-reference-material.md" },
+        { "How to continue a course" = "manuals/learner/continue-a-course.md" },
+        { "How to meet a minimum learning time" = "manuals/learner/meet-a-minimum-learning-time.md" },
+        { "How to stay active on a timed page" = "manuals/learner/stay-active-on-a-timed-page.md" },
+      ] },
+      { "Quizzes" = [
+        { "How to resume a form" = "manuals/learner/resume-a-form.md" },
+        { "How to take a shuffled quiz" = "manuals/learner/take-a-shuffled-quiz.md" },
+        { "How to take a quiz with a question pool" = "manuals/learner/take-a-quiz-with-a-question-pool.md" },
+        { "How to sign a quiz declaration" = "manuals/learner/sign-a-quiz-declaration.md" },
+        { "How to take a timed quiz" = "manuals/learner/take-a-timed-quiz.md" },
+        { "How to retake a quiz" = "manuals/learner/retake-a-quiz.md" },
+        { "How to leave a timed quiz" = "manuals/learner/leave-a-timed-quiz.md" },
+      ] },
+      { "Messaging" = [
+        { "How to start a conversation" = "manuals/learner/start-a-conversation.md" },
+        { "How to reply to a message" = "manuals/learner/reply-to-a-message.md" },
+      ] },
+    ] },
+    { "Educator" = [
+      "manuals/educator/index.md",
+      { "Getting around" = [
+        { "How to navigate to the educator interface" = "manuals/educator/navigate-to-the-educator-interface.md" },
+        { "How to switch organisation" = "manuals/educator/switch-organisation.md" },
+        { "How to view course content" = "manuals/educator/view-course-content.md" },
+      ] },
+      { "Learner progress" = [
+        { "How to follow a learner's progress" = "manuals/educator/follow-a-learners-progress.md" },
+        { "How to see a learner's learning time" = "manuals/educator/see-a-learners-learning-time.md" },
+        { "How to open a cohort report" = "manuals/educator/open-a-cohort-report.md" },
+        { "How to spot retired content" = "manuals/educator/spot-retired-content.md" },
+      ] },
+      { "Quizzes" = [
+        { "How to open a learner's quiz attempt" = "manuals/educator/open-a-quiz-attempt.md" },
+        { "How to review a quiz attempt" = "manuals/educator/review-a-quiz-attempt.md" },
+        { "How to moderate a quiz mark" = "manuals/educator/moderate-a-quiz-mark.md" },
+        { "How to give a learner extra quiz attempts" = "manuals/educator/give-extra-quiz-attempts.md" },
+        { "How to review a disturbed quiz attempt" = "manuals/educator/review-a-disturbed-quiz-attempt.md" },
+        { "How to view quiz questions" = "manuals/educator/view-quiz-questions.md" },
+      ] },
+      { "Messaging" = [
+        { "How to message a learner" = "manuals/educator/message-a-learner.md" },
+        { "How to reply to a learner" = "manuals/educator/reply-to-a-learner.md" },
+        { "How to read a learner's conversations" = "manuals/educator/read-a-learners-conversations.md" },
+      ] },
+      { "Staff and roles" = [
+        { "How to give a staff role" = "manuals/educator/give-a-staff-role.md" },
+        { "How to give access to quiz questions" = "manuals/educator/give-access-to-quiz-questions.md" },
+      ] },
+      { "Audit and history" = [
+        { "How to read the audit log" = "manuals/educator/read-the-audit-log.md" },
+        { "How to read a learner's history" = "manuals/educator/read-a-learners-history.md" },
+      ] },
+      { "Learner administration" = [
+        { "How to deactivate a learner" = "manuals/educator/deactivate-a-learner.md" },
+        { "How to restart a learner's course" = "manuals/educator/restart-a-learners-course.md" },
+        { "How to read a learner's earlier course run" = "manuals/educator/read-an-earlier-course-run.md" },
+      ] },
+    ] },
+    { "Course author" = [
+      "manuals/author/index.md",
+      { "Course content" = [
+        { "How to add media to a topic" = "manuals/author/add-media-to-a-topic.md" },
+        { "How to set a minimum learning time" = "manuals/author/set-a-minimum-learning-time.md" },
+        { "How to retire course content" = "manuals/author/retire-course-content.md" },
+      ] },
+      { "Quizzes" = [
+        { "How to set a quiz pass mark" = "manuals/author/set-a-quiz-pass-mark.md" },
+        { "How to choose what learners see after a quiz" = "manuals/author/show-incorrect-answers-after-a-quiz.md" },
+        { "How to shuffle a quiz" = "manuals/author/shuffle-a-quiz.md" },
+        { "How to draw quiz questions from a pool" = "manuals/author/draw-quiz-questions-from-a-pool.md" },
+        { "How to require a quiz declaration" = "manuals/author/require-a-quiz-declaration.md" },
+        { "How to set a quiz time limit" = "manuals/author/set-a-quiz-time-limit.md" },
+        { "How to limit quiz attempts" = "manuals/author/limit-quiz-attempts.md" },
+      ] },
+      { "Presence and inactivity" = [
+        { "How to set an inactivity rule" = "manuals/author/set-an-inactivity-rule.md" },
+        { "How to end a quiz attempt when the learner leaves" = "manuals/author/set-quiz-disturbance.md" },
+      ] },
+    ] },
+    { "Administrator" = [
+      "manuals/admin/index.md",
+      { "Getting around" = [
+        { "How to open the Admin Panel" = "manuals/admin/open-the-admin-panel.md" },
+      ] },
+      { "Users" = [
+        { "How to force delete a user" = "manuals/admin/force-delete-a-user.md" },
+      ] },
+      { "Messaging" = [
+        { "How to choose who learners can message" = "manuals/admin/choose-who-learners-can-message.md" },
+      ] },
+      { "Presence and inactivity" = [
+        { "How to review automatic exits" = "manuals/admin/review-automatic-exits.md" },
+      ] },
+      { "Deadlines" = [
+        { "How to set a deadline policy" = "manuals/admin/set-a-deadline-policy.md" },
+      ] },
+    ] },
+    { "Reference" = [
+      "manuals/reference/index.md",
+      { "Signing in" = [
+        { "About sign-in and passwords" = "manuals/reference/about-sign-in-and-passwords.md" },
+      ] },
+      { "Courses and content" = [
+        { "About loading course content" = "manuals/reference/about-loading-course-content.md" },
+        { "About content ids" = "manuals/reference/about-content-ids.md" },
+      ] },
+      { "Learner progress" = [
+        { "About learner progress and at-risk flags" = "manuals/reference/about-learner-progress-and-at-risk-flags.md" },
+      ] },
+      { "Quizzes" = [
+        { "About quiz attempt records" = "manuals/reference/about-quiz-attempt-records.md" },
+      ] },
+      { "Messaging" = [
+        { "About messaging settings" = "manuals/reference/about-messaging-settings.md" },
+      ] },
+      { "Roles" = [
+        { "About educator roles" = "manuals/reference/about-educator-roles.md" },
+        { "About custom roles" = "manuals/reference/about-custom-roles.md" },
+      ] },
+      { "Audit and records" = [
+        { "About audit log entries" = "manuals/reference/about-audit-log-entries.md" },
+        { "About record retention" = "manuals/reference/about-record-retention.md" },
+      ] },
+    ] },
   ] },
   { "SACAA compliance" = [
     "sacaa/index.md",

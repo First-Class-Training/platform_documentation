@@ -1,0 +1,35 @@
+# Administrator
+
+Pages for people who set up and look after the learning system: sites, users, content and settings.
+
+## Getting around
+
+- [How to open the Admin Panel](open-the-admin-panel.md): Open the Site administration page from the user menu after you sign in.
+
+## Users
+
+- [How to force delete a user](force-delete-a-user.md): Erase a person's account and every record that hangs off it, with a reason the audit log keeps.
+
+## Messaging
+
+- [How to choose who learners can message](choose-who-learners-can-message.md): Set who learners can start a conversation with, for the whole site, one cohort or one learner.
+
+## Presence and inactivity
+
+- [How to review automatic exits](review-automatic-exits.md): Find each time a presence rule took a learner off a page, and read what the record holds.
+
+## Deadlines
+
+- [How to set a deadline policy](set-a-deadline-policy.md): Decide what happens when learners miss a deadline: whether items close, whether course access ends and how much time they get first.
+
+## Further reading
+
+- [About sign-in and passwords](../reference/about-sign-in-and-passwords.md): Understand how people sign in, which passwords First Class accepts, and what protects an account from guessed passwords.
+- [About loading course content](../reference/about-loading-course-content.md): Understand how course content gets from your files into the learning system: what the load checks, what it skips and what it changes.
+- [About content ids](../reference/about-content-ids.md): Understand why every topic, quiz, question and answer option carries an id, and what happens to learners' records when it changes.
+- [About educator roles](../reference/about-educator-roles.md): Understand what each staff role lets a person see and do, so you can choose who gets which role.
+- [About quiz attempt records](../reference/about-quiz-attempt-records.md): Understand what First Class keeps about every quiz attempt, and where you can read it, so you can answer an auditor's question about who sat what.
+- [About custom roles](../reference/about-custom-roles.md): Understand how your site can have roles of its own, what you can decide about each one, and who sets them up.
+- [About audit log entries](../reference/about-audit-log-entries.md): Understand what each kind of audit log entry records, what its row shows, and which screens list it.
+- [About record retention](../reference/about-record-retention.md): Understand how long the learning system keeps each kind of record, what removes a record, and who can.
+- [About messaging settings](../reference/about-messaging-settings.md): Understand how the site, organisation, cohort and learner messaging settings combine, and what applies when nobody has set anything.

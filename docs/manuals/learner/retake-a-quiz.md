@@ -1,0 +1,182 @@
+---
+flow: quiz-attempt-limits
+audience: learner
+part: 2 of 2
+url_paths:
+  - /
+  - /courses/<id>/
+  - /courses/<id>/<id>/
+  - /courses/<id>/<id>/start_form
+  - /courses/<id>/<id>/fill_form/<id>
+  - /courses/<id>/<id>/complete
+source_files:
+  - submodules/Freedom-LS/freedom_ls/learner_interface/urls.py
+  - submodules/Freedom-LS/freedom_ls/learner_interface/views.py
+  - submodules/Freedom-LS/freedom_ls/learner_interface/utils.py
+  - submodules/Freedom-LS/freedom_ls/learner_interface/templates/learner_interface/dashboard.html
+  - submodules/Freedom-LS/freedom_ls/learner_interface/templates/learner_interface/partials/course_card.html
+  - submodules/Freedom-LS/freedom_ls/learner_interface/templates/learner_interface/_course_base.html
+  - submodules/Freedom-LS/freedom_ls/learner_interface/templates/learner_interface/course_form.html
+  - submodules/Freedom-LS/freedom_ls/learner_interface/templates/learner_interface/partials/exam_previous_attempts.html
+  - submodules/Freedom-LS/freedom_ls/learner_interface/templates/learner_interface/partials/attempt_decision.html
+  - submodules/Freedom-LS/freedom_ls/learner_interface/templates/learner_interface/_exam_runner_base.html
+  - submodules/Freedom-LS/freedom_ls/learner_interface/templates/learner_interface/course_form_page.html
+  - submodules/Freedom-LS/freedom_ls/learner_interface/templates/learner_interface/course_form_complete.html
+  - submodules/Freedom-LS/freedom_ls/learner_interface/templates/cotton/player-footer.html
+  - submodules/Freedom-LS/freedom_ls/learner_interface/static/learner_interface/js/alpine-components.js
+  - submodules/Freedom-LS/freedom_ls/learner_progress/attempts.py
+  - submodules/Freedom-LS/freedom_ls/learner_progress/extra_attempts.py
+  - submodules/Freedom-LS/freedom_ls/base/templatetags/time_tags.py
+  - submodules/Freedom-LS/freedom_ls/form_engine/templates/form_engine/partials/form_facts.html
+  - submodules/Freedom-LS/freedom_ls/form_engine/templates/form_engine/question.html
+captured: 65f02ec9
+upstream_flow: quiz-attempt-limits
+---
+
+# How to retake a quiz
+
+Try a quiz again after failing it, and know how many attempts you have and when you can start
+the next one. In the example, Lwazi Hadebe takes the **Airspace Quiz** in **RPC Airspace
+Module**. It allows 3 attempts and needs 80% to pass. Lwazi fails all three, waiting between
+them, and then gets two extra attempts from staff.
+
+Part 2 of 2. Previous: [How to limit quiz attempts](../author/limit-quiz-attempts.md).
+
+## Who this is for
+
+Learner
+
+## How attempts and waits work
+
+The course author decides how many attempts you get at a quiz, and how long you wait after a
+failed one. A quiz can have a limit, waits, both or neither.
+
+- **Attempts used and left.** When a quiz has a limit, the quiz page and the result page show a
+  line such as **Attempts: 1 of 3 used, 2 left.** An attempt counts once it is submitted. On a
+  quiz without a limit there is no count line.
+- **Waiting after a failure.** The result page says when you can try again, in your own time
+  zone, and counts down the time left. The **Retry quiz** or **Try Again** button stays greyed
+  out until the wait ends. The wait can get longer after each failure.
+- **No attempts left.** When your last allowed attempt fails, the page reads **No attempts
+  left** and there is no button to try again.
+- **Extra attempts.** Your educators can give you extra attempts at a quiz with a limit, such
+  as when a dropped connection cost you one. Your count then shows the higher limit. They can
+  also end a wait early, for your next attempt only.
+- **After a pass.** On a quiz with a limit or waits, you can't sit the quiz again once you pass.
+  The quiz page reads **You passed this quiz, so it can't be retaken.**
+
+First Class checks the limit and the wait every time you start an attempt. Opening the quiz
+another way, such as in a second tab, doesn't get you in early. You land back on the quiz page.
+
+An attempt still counts if the time limit ends it, or if the quiz submits itself when you leave
+it. Your educators can see each attempt you make.
+
+## Take the quiz
+
+1. Open your course at its course page (see [How to open a course](open-a-course.md)).
+
+2. If the course opens on another item, select the quiz by name in the **Course outline**. On the
+   quiz page, read how many attempts you have, then select **Start Form**.
+
+   ![The Airspace Quiz page reading Attempts: 0 of 3 used, 3 left, with that line and the Start Form button outlined.](../images/learner-retake-a-quiz-02.png){ .screenshot loading=lazy }
+
+   *As Learner: Lwazi has 3 attempts. The Your Brand logo above the course outline is where the organisation appears.*
+
+3. On each page, answer the questions, then select **Next**. On the last page, select **Next**,
+   then **Submit**.
+
+   ![The first page of the Airspace Quiz with an answer chosen for each of questions 1 to 3 and the Next button outlined.](../images/learner-retake-a-quiz-03.png){ .screenshot loading=lazy }
+
+   *As Learner: Next saves the page and moves on.*
+
+## Try again after a wait
+
+4. If you didn't pass, the result page reads **Quiz not passed**. Below it, read your attempts
+   used and left, and when you can try again. The time left counts down while you watch.
+
+   ![Lwazi's result page reading Quiz not passed at 50%, with Attempts: 1 of 3 used, 2 left and You can try again at 9 Dec 2026, 22:14 (in 51 s) outlined.](../images/learner-retake-a-quiz-04.png){ .screenshot loading=lazy }
+
+   *As Learner: Lwazi scored 50% and can try again in under a minute.*
+
+5. Use the wait to review the incorrect answers further down the page. At the bottom, the
+   **Retry quiz** button is greyed out until the wait ends.
+
+   ![Bottom of the result page, below the incorrect answers to questions 4 and 6, with the greyed-out Retry quiz button outlined.](../images/learner-retake-a-quiz-05.png){ .screenshot loading=lazy }
+
+   *As Learner: Retry quiz stays off during the wait.*
+
+6. When the time left reaches zero, the line reads **You can try again now.** and **Retry quiz**
+   turns on. You don't need to reload the page. Select **Retry quiz** to start your next
+   attempt.
+
+   ![Bottom of the result page with the Retry quiz button now active and outlined.](../images/learner-retake-a-quiz-06.png){ .screenshot loading=lazy }
+
+   *As Learner: Retry quiz turns on when the wait ends.*
+
+## Come back to the quiz later
+
+You don't need to keep the page open during a wait. Lwazi failed his second attempt too, so
+this time he waits 2 minutes.
+
+7. Open the quiz again from your course card on the **Dashboard** page. The quiz page lists
+   your previous attempts and your attempts used and left. During a wait, it shows the time you
+   can try again and a greyed-out **Try Again** button.
+
+   ![The Airspace Quiz page with two previous attempts at 50%, and Attempts: 2 of 3 used, 1 left, You can try again at 9 Dec 2026, 22:16 and a greyed-out Try Again button outlined.](../images/learner-retake-a-quiz-07.png){ .screenshot loading=lazy }
+
+   *As Learner: the quiz page shows the same wait as the result page.*
+
+8. When the wait ends, the line reads **You can try again now.** Select **Try Again**.
+
+   ![The quiz page reading You can try again now, with that line and the active Try Again button outlined.](../images/learner-retake-a-quiz-08.png){ .screenshot loading=lazy }
+
+   *As Learner: Try Again turns on when the wait ends.*
+
+## When you have no attempts left
+
+9. If your last allowed attempt fails, the result page reads **No attempts left. You have used
+   all 3 attempts.** There is no button to try again, here or on the quiz page. **Return to
+   course** at the bottom of the page takes you back to your course.
+
+   ![Lwazi's result page reading Quiz not passed at 67%, with the warning No attempts left. You have used all 3 attempts outlined.](../images/learner-retake-a-quiz-09.png){ .screenshot loading=lazy }
+
+   *As Learner: the warning replaces the countdown when no attempts are left.*
+
+   You can't get another attempt from inside the course. Ask your educator: staff can give you
+   extra attempts.
+
+## When you are given extra attempts
+
+You get no notification when staff give you extra attempts. Your attempt count changes instead.
+Extra attempts count only for this quiz in your current run of the course. Lwazi lost his
+connection during his third attempt, so Riaan Botha gave him 2 extra attempts and let him start
+at once.
+
+10. Open the quiz from your course. Your attempts line shows the higher limit, such as
+    **Attempts: 3 of 5 used, 2 left.** Select **Try Again** to start your next attempt.
+
+    ![The Airspace Quiz page with three previous attempts, and Attempts: 3 of 5 used, 2 left and the active Try Again button outlined.](../images/learner-retake-a-quiz-10.png){ .screenshot loading=lazy }
+
+    *As Learner: the count shows the limit raised by extra attempts.*
+
+    If staff also ended your wait, **Try Again** is active at once. Staff can take back extra
+    attempts you haven't used, and your count then goes down again.
+
+## Result
+
+Each attempt you submit is marked and counted. After a pass, the course moves on to the next
+item. After a failure, you can try again once any wait ends, until your attempts run out. Extra
+attempts from staff raise your limit.
+
+## What happens next
+
+Nothing more is needed from you. The course author's part is
+[How to limit quiz attempts](../author/limit-quiz-attempts.md).
+
+## Related pages
+
+- [How to take a timed quiz](take-a-timed-quiz.md)
+- [How to continue a course](continue-a-course.md)
+- [How to resume a form](resume-a-form.md)
+- [Learner pages](index.md)
+- [User manual](../index.md)
