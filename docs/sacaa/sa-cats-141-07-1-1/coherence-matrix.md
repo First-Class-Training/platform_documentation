@@ -19,7 +19,7 @@
 
 ### Authentication { #authentication }
 
-#### Risk category 1: Self declaration { #authentication-risk-category-1 }
+#### Risk category 1: Self declaration { #authentication-risk-category-1 .rc-1 }
 
 **ATO/DTO responsibility:** None
 
@@ -32,7 +32,7 @@
 
 **Proof:** [Authentication and identity](coherence-proof.md#authentication-and-identity), [Quiz declarations](coherence-proof.md#quiz-declarations)
 
-#### Risk category 2: Logon via Unique password { #authentication-risk-category-2 }
+#### Risk category 2: Logon via Unique password { #authentication-risk-category-2 .rc-2 }
 
 **ATO/DTO responsibility:** None
 
@@ -46,13 +46,13 @@
 
 **Proof:** [Authentication and identity](coherence-proof.md#authentication-and-identity)
 
-#### Risk category 3: Theory - Logon via Unique password and signature of forms, Practical - instructor signature and license no on forms { #authentication-risk-category-3 }
+#### Risk category 3: Theory - Logon via Unique password and signature of forms, Practical - instructor signature and license no on forms { #authentication-risk-category-3 .rc-3 }
 
 **ATO/DTO responsibility:** Runs practical training. The instructor signs the practical forms with their licence number, and these forms are kept outside First Class LS.
 
 **First Class LS capabilities:** [See Risk Category 4](#authentication-risk-category-4)
 
-#### Risk category 4: Knowledge Test - Logon via Unique password, Rigorous/undeniable identification (biometrics / proxy controlled \*/\* controlled exam environment) record taken before / during assessment, Examiner signature { #authentication-risk-category-4 }
+#### Risk category 4: Knowledge Test - Logon via Unique password, Rigorous/undeniable identification (biometrics / proxy controlled \*/\* controlled exam environment) record taken before / during assessment, Examiner signature { #authentication-risk-category-4 .rc-4 }
 
 **ATO/DTO responsibility:** All formal assessment procedures
 
@@ -69,7 +69,7 @@
 
 **Proof:** [Authentication and identity](coherence-proof.md#authentication-and-identity), [Quiz declarations](coherence-proof.md#quiz-declarations)
 
-#### Risk category 5: SACAA Authorised exam center, proof of ID on entry { #authentication-risk-category-5 }
+#### Risk category 5: SACAA Authorised exam center, proof of ID on entry { #authentication-risk-category-5 .rc-5 }
 
 **ATO/DTO responsibility:** Formal exams are not run in First Class LS (see [section 1](#section-1)). Candidates write them at a SACAA authorised exam centre, with proof of ID on entry.
 
@@ -79,27 +79,27 @@
 
 ### Standards { #standards }
 
-#### Risk category 1: Internally defined Policy { #standards-risk-category-1 }
+#### Risk category 1: Internally defined Policy { #standards-risk-category-1 .rc-1 }
 
 **ATO/DTO responsibility:** Defines its own policy.
 
 **First Class LS capabilities:** [Refer to Risk category 5](#standards-risk-category-5)
 
-#### Risk category 2: Internally defined and potentially approved by SACAA { #standards-risk-category-2 }
+#### Risk category 2: Internally defined and potentially approved by SACAA { #standards-risk-category-2 .rc-2 }
 
 **ATO/DTO responsibility:** Defines its own standards and seeks SACAA approval where needed.
 
 **First Class LS capabilities:** [Refer to Risk category 5](#standards-risk-category-5)
 
-#### Risk category 3: As per regulations { #standards-risk-category-3 }
+#### Risk category 3: As per regulations { #standards-risk-category-3 .rc-3 }
 
 [Refer to Risk category 5](#standards-risk-category-5)
 
-#### Risk category 4: As per regulations { #standards-risk-category-4 }
+#### Risk category 4: As per regulations { #standards-risk-category-4 .rc-4 }
 
 [Refer to Risk category 5](#standards-risk-category-5)
 
-#### Risk category 5: As per regulations { #standards-risk-category-5 }
+#### Risk category 5: As per regulations { #standards-risk-category-5 .rc-5 }
 
 **ATO/DTO responsibility:** Sets its standards as the regulations require.
 
@@ -112,7 +112,7 @@
 
 ### Record keeping { #record-keeping }
 
-#### Risk category 1: Self declaration / Attendance { #record-keeping-risk-category-1 }
+#### Risk category 1: Self declaration / Attendance { #record-keeping-risk-category-1 .rc-1 }
 
 **ATO/DTO responsibility:** None
 
@@ -123,7 +123,7 @@
 
 **Proof:** [Quiz declarations](coherence-proof.md#quiz-declarations), [Quiz attempt records](coherence-proof.md#quiz-attempt-records)
 
-#### Risk category 2: Audit trail { #record-keeping-risk-category-2 }
+#### Risk category 2: Audit trail { #record-keeping-risk-category-2 .rc-2 }
 
 **ATO/DTO responsibility:** None
 
@@ -136,15 +136,15 @@
 
 **Proof:** [Audit log](coherence-proof.md#audit-log), [Quiz attempt records](coherence-proof.md#quiz-attempt-records), [Content version control](coherence-proof.md#content-version-control)
 
-#### Risk category 3: All data kept for 5 years { #record-keeping-risk-category-3 }
+#### Risk category 3: All data kept for 5 years { #record-keeping-risk-category-3 .rc-3 }
 
 [Refer to Risk category 5](#record-keeping-risk-category-5)
 
-#### Risk category 4: All data kept for 5 years { #record-keeping-risk-category-4 }
+#### Risk category 4: All data kept for 5 years { #record-keeping-risk-category-4 .rc-4 }
 
 [Refer to Risk category 5](#record-keeping-risk-category-5)
 
-#### Risk category 5: All data kept for 5 years { #record-keeping-risk-category-5 }
+#### Risk category 5: All data kept for 5 years { #record-keeping-risk-category-5 .rc-5 }
 
 **ATO/DTO responsibility:** Keeps the practical training records held outside First Class LS.
 
@@ -159,11 +159,11 @@
 
 ### Moderation { #moderation }
 
-#### Risk category 1: None { #moderation-risk-category-1 }
+#### Risk category 1: None { #moderation-risk-category-1 .rc-1 }
 
 Not applicable.
 
-#### Risk category 2: Internal { #moderation-risk-category-2 }
+#### Risk category 2: Internal { #moderation-risk-category-2 .rc-2 }
 
 **ATO/DTO responsibility:** [Refer to Risk category 5](#moderation-risk-category-5)
 
@@ -175,15 +175,15 @@ Not applicable.
 
 **Proof:** [Mark moderation](coherence-proof.md#mark-moderation)
 
-#### Risk category 3: Internal moderation and SACAA auditing { #moderation-risk-category-3 }
+#### Risk category 3: Internal moderation and SACAA auditing { #moderation-risk-category-3 .rc-3 }
 
 [Refer to Risk category 5](#moderation-risk-category-5)
 
-#### Risk category 4: Internal moderation and SACAA auditing { #moderation-risk-category-4 }
+#### Risk category 4: Internal moderation and SACAA auditing { #moderation-risk-category-4 .rc-4 }
 
 [Refer to Risk category 5](#moderation-risk-category-5)
 
-#### Risk category 5: Internal moderation and SACAA auditing { #moderation-risk-category-5 }
+#### Risk category 5: Internal moderation and SACAA auditing { #moderation-risk-category-5 .rc-5 }
 
 **ATO/DTO responsibility:** When appropriate, moderates marks, using the mark moderator role in First Class LS. First Class offers moderation as a service.
 
@@ -199,7 +199,7 @@ Not applicable.
 
 ### Assessment { #assessment }
 
-#### Risk category 1: None { #assessment-risk-category-1 }
+#### Risk category 1: None { #assessment-risk-category-1 .rc-1 }
 
 **ATO/DTO responsibility:** None
 
@@ -207,25 +207,25 @@ Not applicable.
 
 - Not required at this risk category.
 
-#### Risk category 2: Online knowledge test, random questions from master list or randomized question and answer order. { #assessment-risk-category-2 }
+#### Risk category 2: Online knowledge test, random questions from master list or randomized question and answer order. { #assessment-risk-category-2 .rc-2 }
 
 **ATO/DTO responsibility:** None
 
 **First Class LS capabilities:** [Refer to Risk category 5](#assessment-risk-category-5)
 
-#### Risk category 3: Online knowledge test, random questions from master list; Instructor verification of knowledge during practical testing prior to completion of forms { #assessment-risk-category-3 }
+#### Risk category 3: Online knowledge test, random questions from master list; Instructor verification of knowledge during practical testing prior to completion of forms { #assessment-risk-category-3 .rc-3 }
 
 **ATO/DTO responsibility:** Runs practical testing and verifies the learner's knowledge before completing the forms.
 
 **First Class LS capabilities:** [Refer to Risk category 5](#assessment-risk-category-5)
 
-#### Risk category 4: Online knowledge test, random questions and answers from master list { #assessment-risk-category-4 }
+#### Risk category 4: Online knowledge test, random questions and answers from master list { #assessment-risk-category-4 .rc-4 }
 
 **ATO/DTO responsibility:** None
 
 **First Class LS capabilities:** [Refer to Risk category 5](#assessment-risk-category-5)
 
-#### Risk category 5: As per regulations { #assessment-risk-category-5 }
+#### Risk category 5: As per regulations { #assessment-risk-category-5 .rc-5 }
 
 **ATO/DTO responsibility:** Assesses as the regulations require.
 
@@ -244,29 +244,29 @@ Not applicable.
 
 ### Remediation { #remediation }
 
-#### Risk category 1: None { #remediation-risk-category-1 }
+#### Risk category 1: None { #remediation-risk-category-1 .rc-1 }
 
 Not applicable
 
-#### Risk category 2: Any incorrect answers immediately remediated as per online database { #remediation-risk-category-2 }
+#### Risk category 2: Any incorrect answers immediately remediated as per online database { #remediation-risk-category-2 .rc-2 }
 
 **ATO/DTO responsibility:** None
 
 **First Class LS capabilities:** [Refer to Risk category 5](#remediation-risk-category-5)
 
-#### Risk category 3: Any incorrect answers immediately remediated as per online database for online or verbal discussion with learner { #remediation-risk-category-3 }
+#### Risk category 3: Any incorrect answers immediately remediated as per online database for online or verbal discussion with learner { #remediation-risk-category-3 .rc-3 }
 
 **ATO/DTO responsibility:** Discusses incorrect answers with the learner where needed.
 
 **First Class LS capabilities:** [Refer to Risk category 5](#remediation-risk-category-5)
 
-#### Risk category 4: Any incorrect answers immediately remediated { #remediation-risk-category-4 }
+#### Risk category 4: Any incorrect answers immediately remediated { #remediation-risk-category-4 .rc-4 }
 
 **ATO/DTO responsibility:** None
 
 **First Class LS capabilities:** [Refer to Risk category 5](#remediation-risk-category-5)
 
-#### Risk category 5: As per regulations { #remediation-risk-category-5 }
+#### Risk category 5: As per regulations { #remediation-risk-category-5 .rc-5 }
 
 **ATO/DTO responsibility:** Remediates as the regulations require.
 
@@ -282,7 +282,7 @@ Not applicable
 
 ### Security Features { #security-features }
 
-#### Risk category 1: Can match signature if warranted by audit { #security-features-risk-category-1 }
+#### Risk category 1: Can match signature if warranted by audit { #security-features-risk-category-1 .rc-1 }
 
 **ATO/DTO responsibility:** Matches the signature when an audit calls for it.
 
@@ -292,25 +292,25 @@ Not applicable
 
 **Proof:** [Quiz declarations](coherence-proof.md#quiz-declarations)
 
-#### Risk category 2: Internal annual audit to database access and internal audit trail of results { #security-features-risk-category-2 }
+#### Risk category 2: Internal annual audit to database access and internal audit trail of results { #security-features-risk-category-2 .rc-2 }
 
 **ATO/DTO responsibility:** None
 
 **First Class LS capabilities:** [Refer to Risk category 5](#security-features-risk-category-5)
 
-#### Risk category 3: Secure database of questions, annual audit of access to database theory: Online verification { #security-features-risk-category-3 }
+#### Risk category 3: Secure database of questions, annual audit of access to database theory: Online verification { #security-features-risk-category-3 .rc-3 }
 
 **ATO/DTO responsibility:** None
 
 **First Class LS capabilities:** [Refer to Risk category 5](#security-features-risk-category-5)
 
-#### Risk category 4: Secure database of questions, annual audit of access to database { #security-features-risk-category-4 }
+#### Risk category 4: Secure database of questions, annual audit of access to database { #security-features-risk-category-4 .rc-4 }
 
 **ATO/DTO responsibility:** None
 
 **First Class LS capabilities:** [Refer to Risk category 5](#security-features-risk-category-5)
 
-#### Risk category 5: As per standard operating procedures { #security-features-risk-category-5 }
+#### Risk category 5: As per standard operating procedures { #security-features-risk-category-5 .rc-5 }
 
 **ATO/DTO responsibility:** Follows its standard operating procedures.
 

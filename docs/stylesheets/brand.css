@@ -128,3 +128,30 @@
 /* ---- Footer: same background as the header in both schemes ---- */
 .md-footer,
 .md-footer-meta { background-color: var(--md-default-bg-color--light); }
+
+/* ---- Risk category headings: add { .rc-1 } to { .rc-5 } to a heading ----
+   A coloured number before the title. Low to high risk runs green, blue, amber, orange, red. */
+.md-typeset .rc-1 { --rc: var(--fc-success); }
+.md-typeset .rc-2 { --rc: var(--fc-info); }
+.md-typeset .rc-3 { --rc: var(--fc-warning); }
+.md-typeset .rc-4 { --rc: var(--fc-orange); }
+.md-typeset .rc-5 { --rc: var(--fc-error); }
+.md-typeset :is(.rc-1, .rc-2, .rc-3, .rc-4, .rc-5)::before {
+  display: inline-block;
+  width: 1.5em;
+  height: 1.5em;
+  line-height: 1.5em;
+  margin-right: 0.5em;
+  border-radius: 50%;
+  background-color: var(--rc);
+  color: #FFFFFF;
+  font-size: 0.85em;
+  font-weight: 700;
+  text-align: center;
+  vertical-align: 0.1em;
+}
+.md-typeset .rc-1::before { content: "1"; }
+.md-typeset .rc-2::before { content: "2"; }
+.md-typeset .rc-3::before { content: "3"; }
+.md-typeset .rc-4::before { content: "4"; }
+.md-typeset .rc-5::before { content: "5"; }
